@@ -1,0 +1,42 @@
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: lime;
+    overflow: hidden;
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+li a:hover{
+    background-color: black;
+}
+.cars{
+    background-color: brown;
+    padding: 20px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    border: 2px,dotted black;
+}
+iframe{
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+    outline: none;
+    flex: 1;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 450px; /* Set a height for the videos */
+}
